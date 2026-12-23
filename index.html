@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DRAKHAR | Un mundo de héroes y mazmorras</title>
+  <meta name="description" content="Conoce DRAKHAR, un videojuego de héroes y mazmorras en desarrollo.">
+  <style>
+    :root{color-scheme:dark;--gold:#e9c68c;--muted:#c3b9ae;--edge:#5d4b3c;--ink:#100d0e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#100d0e;color:#f5ecdf;font:16px/1.65 Georgia,serif}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{border-bottom:1px solid #544235;background:#141011}header .wrap{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{font-size:22px;font-weight:bold;letter-spacing:.19em;color:var(--gold);text-decoration:none}.tag{color:#c3ad90;font:11px/1.5 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+    .hero{position:relative;overflow:hidden;border-bottom:1px solid #513c31;background:radial-gradient(ellipse at 76% 25%,#653121 0,transparent 38%),radial-gradient(ellipse at 26% 85%,#3e2b25 0,transparent 44%),linear-gradient(125deg,#171416,#2a1817 60%,#130f11)}
+    .hero:after{content:"";position:absolute;inset:20px;border:1px solid #b58b5930;pointer-events:none}
+    .hero .wrap{position:relative;padding:116px 0 122px;max-width:1080px}.overline{color:#dcb980;text-transform:uppercase;letter-spacing:.24em;font:11px/1.5 Arial,sans-serif;font-weight:bold}
+    h1{font-size:clamp(48px,10vw,104px);line-height:1.02;letter-spacing:.105em;color:#f0d2a2;margin:22px 0 18px;text-shadow:0 3px 30px #000}.lead{font-size:clamp(19px,3vw,25px);color:#f0dfca;max-width:680px;margin:0 0 22px}.intro{max-width:610px;color:#cfc2b2;margin:0;font-size:17px}
+    main .wrap{padding:78px 0 96px}.eyebrow{font:11px/1.5 Arial,sans-serif;color:#c6a675;letter-spacing:.23em;text-transform:uppercase}h2{font-size:clamp(29px,5vw,43px);line-height:1.2;margin:12px 0 16px;color:#f0e4d3}.description{max-width:720px;color:var(--muted);font-size:17px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}.card{border:1px solid #4d3b30;background:linear-gradient(155deg,#221c1b,#171314);padding:26px}.number{color:#c99a63;font:11px Arial,sans-serif;letter-spacing:.18em}.card h3{font-size:20px;color:#ead2ac;margin:14px 0 9px}.card p{margin:0;color:#c3b8ab;font-size:15px}
+    .status{margin-top:40px;border-left:3px solid #c29460;padding:3px 0 3px 18px;color:#cfc3b5}.status strong{color:#e5c697}
+    footer{border-top:1px solid #4a3830;background:#0c0a0b;color:#a99e90}footer .wrap{padding:26px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:13px/1.6 Arial,sans-serif}
+    @media(max-width:650px){header .wrap{min-height:68px}.tag{font-size:10px}.hero .wrap{padding:83px 0 90px}.cards{grid-template-columns:1fr}main .wrap{padding:56px 0 65px}.hero:after{inset:12px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a class="brand" href="#inicio">DRAKHAR</a><span class="tag">Un mundo en desarrollo</span></div></header>
+  <section class="hero" id="inicio"><div class="wrap">
+    <div class="overline">Héroes · Mazmorras · Progresión</div>
+    <h1>DRAKHAR</h1>
+    <p class="lead">Prepara a tus héroes para los desafíos que les esperan.</p>
+    <p class="intro">Un videojuego en desarrollo donde los héroes exploran mazmorras, enfrentan enemigos y consiguen equipo para seguir avanzando.</p>
+  </div></section>
+  <main><div class="wrap">
+    <div class="eyebrow">Sobre el juego</div>
+    <h2>Una aventura para avanzar</h2>
+    <p class="description">En DRAKHAR, cada desafío forma parte del camino. Prepara tu equipo, mejora a tus héroes y explora las zonas del juego.</p>
+    <div class="cards">
+      <article class="card"><span class="number">01 / HÉROES</span><h3>Forma tu equipo</h3><p>Elige y equipa a tus héroes para enfrentar los combates.</p></article>
+      <article class="card"><span class="number">02 / MAZMORRAS</span><h3>Entra en las zonas</h3><p>Recorre mazmorras y enfréntate a los enemigos del camino.</p></article>
+      <article class="card"><span class="number">03 / PROGRESIÓN</span><h3>Consigue equipo</h3><p>Reúne recompensas y prepara a tus héroes para nuevos retos.</p></article>
+    </div>
+    <p class="status"><strong>Estado:</strong> DRAKHAR está en desarrollo. La página y sus funciones se irán completando.</p>
+  </div></main>
+  <footer><div class="wrap"><span>DRAKHAR · Videojuego en desarrollo</span><span>Política de privacidad: pendiente de publicación.</span></div></footer>
+</body>
+</html>
